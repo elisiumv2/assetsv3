@@ -1,0 +1,2 @@
+Original Silk: derived from the user-supplied rbxscriptz-background.gif.
+Midnight Silk, Blue Hour, Rose Quartz: procedural Blender materials created for Elisium V3.

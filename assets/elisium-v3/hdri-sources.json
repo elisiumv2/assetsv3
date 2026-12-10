@@ -1,0 +1,109 @@
+{
+  "_comment": "JSON, Blender 5.2. CC0 environment sources resolved from the official Poly Haven API.",
+  "verified_utc": "2026-12-08",
+  "total_bytes": 114470499,
+  "assets": [
+    {
+      "slug": "qwantani_sunrise_puresky",
+      "name": "Qwantani Sunrise (Pure Sky)",
+      "authors": {
+        "Greg Zaal": "Photography",
+        "Jarod Guest": "Processing"
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "asset_url": "https://polyhaven.com/a/qwantani_sunrise_puresky",
+      "api_info_url": "https://api.polyhaven.com/info/qwantani_sunrise_puresky",
+      "api_files_url": "https://api.polyhaven.com/files/qwantani_sunrise_puresky",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/qwantani_sunrise_puresky_4k.hdr",
+      "source_size": 16880600,
+      "source_md5": "201d05f722c5a4c43e5bd476abc5cb2b",
+      "resolution": "4k",
+      "format": "hdr",
+      "description": "Free 24K unclipped HDRI: pure, low-contrast sunrise sky - soft warm rim light and cool ambient fill, perfect for outdoor renders, product shots and archviz.",
+      "path": "assets/elisium-v3/source-hdris/qwantani_sunrise_puresky_4k.hdr",
+      "sha256": "832faa8891cf47d5fc55dbd07cc0b6c8f0dedc2ef136a64410cf81ad0c671c99"
+    },
+    {
+      "slug": "kloppenheim_06_puresky",
+      "name": "Kloppenheim 06 (Pure Sky)",
+      "authors": {
+        "Greg Zaal": "Original",
+        "Jarod Guest": "Sky edits"
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "asset_url": "https://polyhaven.com/a/kloppenheim_06_puresky",
+      "api_info_url": "https://api.polyhaven.com/info/kloppenheim_06_puresky",
+      "api_files_url": "https://api.polyhaven.com/files/kloppenheim_06_puresky",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloppenheim_06_puresky_4k.hdr",
+      "source_size": 17385661,
+      "source_md5": "63e9826c43b973f8b6ecb07cb6a89227",
+      "resolution": "4k",
+      "format": "hdr",
+      "description": "Free 24K unclipped HDRI. Soft, low-contrast sunrise with warm sun rays breaking through scattered clouds, cool blue ambient light.",
+      "path": "assets/elisium-v3/source-hdris/kloppenheim_06_puresky_4k.hdr",
+      "sha256": "1bebd7cbbfb5c48a642f03d93bffbabb2c42d0b109061f37a72259d1cbdb3053"
+    },
+    {
+      "slug": "lago_disola",
+      "name": "Lago d'Isola",
+      "authors": {
+        "Andreas Mischok": "All"
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "asset_url": "https://polyhaven.com/a/lago_disola",
+      "api_info_url": "https://api.polyhaven.com/info/lago_disola",
+      "api_files_url": "https://api.polyhaven.com/files/lago_disola",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/lago_disola_4k.hdr",
+      "source_size": 26197094,
+      "source_md5": "a796e3245175b409e675e692beea65f8",
+      "resolution": "4k",
+      "format": "hdr",
+      "description": "Free 20K unclipped HDRI - high-contrast midday alpine winter scene with sun, scattered clouds, frozen lake, forested shores and crisp light.",
+      "path": "assets/elisium-v3/source-hdris/lago_disola_4k.hdr",
+      "sha256": "49b02525462f1e518bc39907277300d38bc611bbbc4703979d7881a9193c882c"
+    },
+    {
+      "slug": "klippad_sunrise_1",
+      "name": "Klippad Sunrise 1",
+      "authors": {
+        "Greg Zaal": "All"
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "asset_url": "https://polyhaven.com/a/klippad_sunrise_1",
+      "api_info_url": "https://api.polyhaven.com/info/klippad_sunrise_1",
+      "api_files_url": "https://api.polyhaven.com/files/klippad_sunrise_1",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/klippad_sunrise_1_4k.hdr",
+      "source_size": 25820017,
+      "source_md5": "a62de64e16eaf332df2beacec20273ff",
+      "resolution": "4k",
+      "format": "hdr",
+      "description": "Free 24K unclipped HDRI: soft, low contrast sunrise over a rocky Namaqualand hilltop, warm rays through light clouds for arid desert/mountain valley atmosphere.",
+      "path": "assets/elisium-v3/source-hdris/klippad_sunrise_1_4k.hdr",
+      "sha256": "ef8745bfcc14b0fb1651680f45e358b171469a64d49f7b9f032006f721ff48a5"
+    },
+    {
+      "slug": "street_lamp",
+      "name": "Street Lamp",
+      "authors": {
+        "Greg Zaal": "All"
+      },
+      "license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "asset_url": "https://polyhaven.com/a/street_lamp",
+      "api_info_url": "https://api.polyhaven.com/info/street_lamp",
+      "api_files_url": "https://api.polyhaven.com/files/street_lamp",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/street_lamp_4k.hdr",
+      "source_size": 28187127,
+      "source_md5": "df5971e26af5ebebc1f3e5c8e3b9453b",
+      "resolution": "4k",
+      "format": "hdr",
+      "description": "Free 16K, unclipped HDRI of a suburban night: warm streetlamp glow, high-contrast shadows, partly cloudy sky and scattered artificial lights.",
+      "path": "assets/elisium-v3/source-hdris/street_lamp_4k.hdr",
+      "sha256": "eb83b7baceb0d74f105b5fec2e38a45d0708b3964eb4a9889a6fc4346c9ed3a8"
+    }
+  ]
+}
