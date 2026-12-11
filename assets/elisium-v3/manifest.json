@@ -1,0 +1,1409 @@
+{
+  "skyboxes-v2/3am-bus-stop_Bk": {
+    "Path": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Bk.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Bk.png",
+    "Size": 2615245,
+    "Cache": "71cac3ee45daabff6843.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/3am-bus-stop_Dn": {
+    "Path": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Dn.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Dn.png",
+    "Size": 2273336,
+    "Cache": "c666b316da658ec32bdf.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/3am-bus-stop_Ft": {
+    "Path": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Ft.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Ft.png",
+    "Size": 2698212,
+    "Cache": "5b8d2d6c44de8585c8bd.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/3am-bus-stop_Lf": {
+    "Path": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Lf.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Lf.png",
+    "Size": 2794321,
+    "Cache": "d12e2e9f13e3e5550245.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/3am-bus-stop_Rt": {
+    "Path": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Rt.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Rt.png",
+    "Size": 2509184,
+    "Cache": "7a9cff634279497768c0.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/3am-bus-stop_Up": {
+    "Path": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Up.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/3am-bus-stop_Up.png",
+    "Size": 2709169,
+    "Cache": "48c3a83aeeb9fe79bc4a.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterglow-skyrail_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Bk.jpg",
+    "Size": 96465,
+    "Cache": "2720b1cc825f22d2b9cd.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterglow-skyrail_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Dn.jpg",
+    "Size": 58931,
+    "Cache": "8b2eb873d47630d1f64e.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterglow-skyrail_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Ft.jpg",
+    "Size": 105378,
+    "Cache": "f72239f061776c26ef83.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterglow-skyrail_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Lf.jpg",
+    "Size": 100079,
+    "Cache": "7c4f7ec13e24794e5860.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterglow-skyrail_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Rt.jpg",
+    "Size": 102635,
+    "Cache": "d97c6af5e1879176b839.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterglow-skyrail_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterglow-skyrail_Up.jpg",
+    "Size": 86550,
+    "Cache": "58eec69e0c74ea68f60c.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterhours-maglev_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Bk.jpg",
+    "Size": 87621,
+    "Cache": "ab1641b320776883fc9a.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterhours-maglev_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Dn.jpg",
+    "Size": 23651,
+    "Cache": "91a63ae6a0dc8b8b11a9.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterhours-maglev_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Ft.jpg",
+    "Size": 100710,
+    "Cache": "99efdfbd281fc92dacb9.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterhours-maglev_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Lf.jpg",
+    "Size": 87819,
+    "Cache": "86135325ba2366f946ea.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterhours-maglev_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Rt.jpg",
+    "Size": 92061,
+    "Cache": "e40f8238eb9e9690a46d.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/afterhours-maglev_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/afterhours-maglev_Up.jpg",
+    "Size": 34074,
+    "Cache": "c340b16353ac6b32a122.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/alpine-relay-2026_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Bk.jpg",
+    "Size": 95535,
+    "Cache": "768df64fe477865b6b72.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/alpine-relay-2026_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Dn.jpg",
+    "Size": 23804,
+    "Cache": "4a59e0fc61ec0d41e058.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/alpine-relay-2026_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Ft.jpg",
+    "Size": 85222,
+    "Cache": "af8a2c29c0060a205d6c.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/alpine-relay-2026_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Lf.jpg",
+    "Size": 87686,
+    "Cache": "557e89fd1017f480c504.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/alpine-relay-2026_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Rt.jpg",
+    "Size": 91347,
+    "Cache": "52ca49b9e269b302850e.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/alpine-relay-2026_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/alpine-relay-2026_Up.jpg",
+    "Size": 36556,
+    "Cache": "d4e334933f6aa9ae621d.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/banyan-terraces_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Bk.jpg",
+    "Size": 73561,
+    "Cache": "d64b277f3d58caab80f9.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/banyan-terraces_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Dn.jpg",
+    "Size": 13673,
+    "Cache": "d49ce0f16d404547de1d.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/banyan-terraces_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Ft.jpg",
+    "Size": 90770,
+    "Cache": "83b99efb9938b78cf4fc.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/banyan-terraces_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Lf.jpg",
+    "Size": 71084,
+    "Cache": "c83625bc88903ea6f647.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/banyan-terraces_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Rt.jpg",
+    "Size": 81463,
+    "Cache": "e43aa697fd6829ef6eb3.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/banyan-terraces_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/banyan-terraces_Up.jpg",
+    "Size": 54750,
+    "Cache": "18008b769dc7d5c532f4.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/brass-meridian_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Bk.jpg",
+    "Size": 59151,
+    "Cache": "3662bafe029e223997b6.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/brass-meridian_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Dn.jpg",
+    "Size": 19269,
+    "Cache": "5351f6987b0bf754da86.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/brass-meridian_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Ft.jpg",
+    "Size": 49328,
+    "Cache": "674c71502120f31eb7ee.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/brass-meridian_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Lf.jpg",
+    "Size": 51327,
+    "Cache": "ec50040744779b7cc71d.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/brass-meridian_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Rt.jpg",
+    "Size": 49338,
+    "Cache": "8c27b3ba6fa8178d1e8a.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/brass-meridian_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/brass-meridian_Up.jpg",
+    "Size": 42794,
+    "Cache": "2cb13bd1d7d7985e0e52.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/canyon-telemetry_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Bk.jpg",
+    "Size": 64387,
+    "Cache": "2682d64ebb7f3ffa8c87.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/canyon-telemetry_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Dn.jpg",
+    "Size": 17593,
+    "Cache": "51ef8db126bc6700b36a.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/canyon-telemetry_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Ft.jpg",
+    "Size": 76546,
+    "Cache": "e5aaa26a60e19f396277.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/canyon-telemetry_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Lf.jpg",
+    "Size": 67456,
+    "Cache": "9fbec297f8c1bbfa6b26.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/canyon-telemetry_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Rt.jpg",
+    "Size": 61638,
+    "Cache": "4002fb245b515ffb254e.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/canyon-telemetry_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/canyon-telemetry_Up.jpg",
+    "Size": 47832,
+    "Cache": "d9f492a8b102f8afb77a.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/capybara-springs_Bk": {
+    "Path": "assets/elisium-v3/skyboxes-v2/capybara-springs_Bk.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/capybara-springs_Bk.png",
+    "Size": 2637755,
+    "Cache": "8d0ffc600fcf26ff79b2.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/capybara-springs_Dn": {
+    "Path": "assets/elisium-v3/skyboxes-v2/capybara-springs_Dn.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/capybara-springs_Dn.png",
+    "Size": 2232116,
+    "Cache": "3e081c17882980eae462.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/capybara-springs_Ft": {
+    "Path": "assets/elisium-v3/skyboxes-v2/capybara-springs_Ft.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/capybara-springs_Ft.png",
+    "Size": 2582522,
+    "Cache": "5b251cb75e9d43acbbdb.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/capybara-springs_Lf": {
+    "Path": "assets/elisium-v3/skyboxes-v2/capybara-springs_Lf.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/capybara-springs_Lf.png",
+    "Size": 2511885,
+    "Cache": "bf6285f84bf79aaf7f39.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/capybara-springs_Rt": {
+    "Path": "assets/elisium-v3/skyboxes-v2/capybara-springs_Rt.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/capybara-springs_Rt.png",
+    "Size": 2618663,
+    "Cache": "94d386513907c4cff307.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/capybara-springs_Up": {
+    "Path": "assets/elisium-v3/skyboxes-v2/capybara-springs_Up.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/capybara-springs_Up.png",
+    "Size": 2536985,
+    "Cache": "faab166507b7d8ee785b.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cathedral-of-tides_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Bk.jpg",
+    "Size": 54358,
+    "Cache": "bf25785e0c5bf9b5c607.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cathedral-of-tides_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Dn.jpg",
+    "Size": 38542,
+    "Cache": "5f31c233e93ac1d99658.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cathedral-of-tides_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Ft.jpg",
+    "Size": 61453,
+    "Cache": "74a0c927983d5974b1f1.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cathedral-of-tides_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Lf.jpg",
+    "Size": 59903,
+    "Cache": "12a8db15cf80be6f7611.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cathedral-of-tides_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Rt.jpg",
+    "Size": 60440,
+    "Cache": "ee9b53fca0b31949b013.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cathedral-of-tides_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/cathedral-of-tides_Up.jpg",
+    "Size": 32018,
+    "Cache": "d8b580ecf5ef086de591.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cloud-islands_Bk": {
+    "Path": "assets/elisium-v3/skyboxes-v2/cloud-islands_Bk.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/cloud-islands_Bk.png",
+    "Size": 2403478,
+    "Cache": "b716b5e44fd0427944fe.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cloud-islands_Dn": {
+    "Path": "assets/elisium-v3/skyboxes-v2/cloud-islands_Dn.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/cloud-islands_Dn.png",
+    "Size": 2220929,
+    "Cache": "487a24b098844e86ba47.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cloud-islands_Ft": {
+    "Path": "assets/elisium-v3/skyboxes-v2/cloud-islands_Ft.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/cloud-islands_Ft.png",
+    "Size": 2419769,
+    "Cache": "c654f4622014d423e9da.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cloud-islands_Lf": {
+    "Path": "assets/elisium-v3/skyboxes-v2/cloud-islands_Lf.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/cloud-islands_Lf.png",
+    "Size": 2346307,
+    "Cache": "75d26d97e953b1d3dcf5.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cloud-islands_Rt": {
+    "Path": "assets/elisium-v3/skyboxes-v2/cloud-islands_Rt.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/cloud-islands_Rt.png",
+    "Size": 2472588,
+    "Cache": "37eceea831a251784ab3.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/cloud-islands_Up": {
+    "Path": "assets/elisium-v3/skyboxes-v2/cloud-islands_Up.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/cloud-islands_Up.png",
+    "Size": 2536985,
+    "Cache": "faab166507b7d8ee785b.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/corona-citadel_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Bk.jpg",
+    "Size": 74828,
+    "Cache": "7f6118319d881ac49b80.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/corona-citadel_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Dn.jpg",
+    "Size": 43960,
+    "Cache": "67bf3c2188a9322c47a6.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/corona-citadel_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Ft.jpg",
+    "Size": 81816,
+    "Cache": "91f5bbd72eb951e8450d.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/corona-citadel_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Lf.jpg",
+    "Size": 77264,
+    "Cache": "cbcc98c05d2458ccc3f5.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/corona-citadel_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Rt.jpg",
+    "Size": 80381,
+    "Cache": "2e4eaa018b8da25d7b80.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/corona-citadel_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/corona-citadel_Up.jpg",
+    "Size": 90670,
+    "Cache": "ee3f5e2e858b74121795.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/earthrise-listening-post_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Bk.jpg",
+    "Size": 79823,
+    "Cache": "a0b50cc3c8dc68dda624.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/earthrise-listening-post_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Dn.jpg",
+    "Size": 58231,
+    "Cache": "cfaafdb0d68801ee08f2.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/earthrise-listening-post_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Ft.jpg",
+    "Size": 87815,
+    "Cache": "91da4f925808138e5d95.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/earthrise-listening-post_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Lf.jpg",
+    "Size": 79905,
+    "Cache": "c87e7bf0a2d3fb5d99cf.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/earthrise-listening-post_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Rt.jpg",
+    "Size": 80212,
+    "Cache": "23d9a6ca37d82cff791c.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/earthrise-listening-post_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/earthrise-listening-post_Up.jpg",
+    "Size": 31241,
+    "Cache": "64e205285b2828bd308c.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/gardens-of-the-updraft_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Bk.jpg",
+    "Size": 49503,
+    "Cache": "d4a69986876ec0b0bacc.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/gardens-of-the-updraft_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Dn.jpg",
+    "Size": 10736,
+    "Cache": "30ea50883119bcd414ef.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/gardens-of-the-updraft_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Ft.jpg",
+    "Size": 55485,
+    "Cache": "259a072d8fa92335ac37.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/gardens-of-the-updraft_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Lf.jpg",
+    "Size": 55779,
+    "Cache": "2b27a76aba49d0e7d856.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/gardens-of-the-updraft_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Rt.jpg",
+    "Size": 59623,
+    "Cache": "947d0c1f551d2ef1da13.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/gardens-of-the-updraft_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/gardens-of-the-updraft_Up.jpg",
+    "Size": 37397,
+    "Cache": "fad9f8d2cef071700e6e.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/kestrel-shoals_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Bk.jpg",
+    "Size": 76946,
+    "Cache": "d9f1532d985047b8ec6a.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/kestrel-shoals_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Dn.jpg",
+    "Size": 23655,
+    "Cache": "9140f1ffd1248db67cdd.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/kestrel-shoals_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Ft.jpg",
+    "Size": 83237,
+    "Cache": "388d44f20a4317553065.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/kestrel-shoals_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Lf.jpg",
+    "Size": 79049,
+    "Cache": "eec6b4f8cf39b2cbb8df.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/kestrel-shoals_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Rt.jpg",
+    "Size": 75512,
+    "Cache": "43483ca834e125875450.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/kestrel-shoals_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/kestrel-shoals_Up.jpg",
+    "Size": 52166,
+    "Cache": "0c03a003c91fc22c5858.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lake-lucerne_Bk": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Bk.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Bk.png",
+    "Size": 3201418,
+    "Cache": "e56bdeea462a2f494201.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lake-lucerne_Dn": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Dn.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Dn.png",
+    "Size": 4567151,
+    "Cache": "d1b8f65c8b30ec3c0c0a.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lake-lucerne_Ft": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Ft.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Ft.png",
+    "Size": 4170428,
+    "Cache": "411d062b070ada0244ba.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lake-lucerne_Lf": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Lf.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Lf.png",
+    "Size": 3449538,
+    "Cache": "c040f4c3bf92ba3e2ce3.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lake-lucerne_Rt": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Rt.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Rt.png",
+    "Size": 3706269,
+    "Cache": "fd30791db6ccd00b24c1.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lake-lucerne_Up": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Up.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lake-lucerne_Up.png",
+    "Size": 2704788,
+    "Cache": "eb36c8b69c45b562ac1d.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lantern-mile_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Bk.jpg",
+    "Size": 77260,
+    "Cache": "19c9db78a83217b37ad0.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lantern-mile_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Dn.jpg",
+    "Size": 51071,
+    "Cache": "60818760d98c3040cf45.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lantern-mile_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Ft.jpg",
+    "Size": 93817,
+    "Cache": "37a8864c4d30bbb16dc8.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lantern-mile_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Lf.jpg",
+    "Size": 91903,
+    "Cache": "03b2fc84a937b4f35df1.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lantern-mile_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Rt.jpg",
+    "Size": 83872,
+    "Cache": "c8a5265c1cd55be4eba6.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lantern-mile_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/lantern-mile_Up.jpg",
+    "Size": 79873,
+    "Cache": "db0d9a22fbbd5a36cb80.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/leviathan-nocturne_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Bk.jpg",
+    "Size": 59918,
+    "Cache": "fdfc657d2379d58fd9f5.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/leviathan-nocturne_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Dn.jpg",
+    "Size": 50796,
+    "Cache": "a4e0dcf3fb71ddb15e44.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/leviathan-nocturne_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Ft.jpg",
+    "Size": 77247,
+    "Cache": "fa08793511149770bbda.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/leviathan-nocturne_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Lf.jpg",
+    "Size": 70209,
+    "Cache": "8c7fd21bc6a02feb4ecf.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/leviathan-nocturne_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Rt.jpg",
+    "Size": 72460,
+    "Cache": "e8e5c3c034cfbae09a9b.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/leviathan-nocturne_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/leviathan-nocturne_Up.jpg",
+    "Size": 91206,
+    "Cache": "372bde41d4c9e04b53ab.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lunar-base-2026_Bk": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Bk.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Bk.png",
+    "Size": 2283410,
+    "Cache": "98724567069ee991d656.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lunar-base-2026_Dn": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Dn.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Dn.png",
+    "Size": 2288163,
+    "Cache": "a991d0230aa867b8ff5e.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lunar-base-2026_Ft": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Ft.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Ft.png",
+    "Size": 2363676,
+    "Cache": "da4e617f9fb9e524c486.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lunar-base-2026_Lf": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Lf.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Lf.png",
+    "Size": 2313472,
+    "Cache": "eec0a77e147094234b23.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lunar-base-2026_Rt": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Rt.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Rt.png",
+    "Size": 2262207,
+    "Cache": "0bcf557fc49e02046178.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/lunar-base-2026_Up": {
+    "Path": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Up.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/lunar-base-2026_Up.png",
+    "Size": 2218655,
+    "Cache": "f6986fb75e513135493f.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mirrorfrost-sound_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Bk.jpg",
+    "Size": 63574,
+    "Cache": "6be5ab944b81d3b47ef9.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mirrorfrost-sound_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Dn.jpg",
+    "Size": 18795,
+    "Cache": "f3c2735a760f48689201.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mirrorfrost-sound_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Ft.jpg",
+    "Size": 60206,
+    "Cache": "80f4d03c9bd41c181c89.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mirrorfrost-sound_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Lf.jpg",
+    "Size": 56250,
+    "Cache": "67fbe4d7d4b6328d9dac.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mirrorfrost-sound_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Rt.jpg",
+    "Size": 62299,
+    "Cache": "0cd3dc52e9bec8042d03.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mirrorfrost-sound_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mirrorfrost-sound_Up.jpg",
+    "Size": 63486,
+    "Cache": "2b184c39081fc92fe0bc.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mothwatch-conservatory_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Bk.jpg",
+    "Size": 64018,
+    "Cache": "f0f0add1a17ddf1bde92.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mothwatch-conservatory_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Dn.jpg",
+    "Size": 37894,
+    "Cache": "50f97ca8411ac3cdb14d.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mothwatch-conservatory_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Ft.jpg",
+    "Size": 66733,
+    "Cache": "a964d53ba9062c1abf4d.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mothwatch-conservatory_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Lf.jpg",
+    "Size": 63150,
+    "Cache": "dfeb6bf77814c9b6f775.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mothwatch-conservatory_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Rt.jpg",
+    "Size": 61234,
+    "Cache": "4c088f9dacc471e73c1c.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/mothwatch-conservatory_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/mothwatch-conservatory_Up.jpg",
+    "Size": 37178,
+    "Cache": "c8feb38b70669f18de03.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/origami-cloud-fleet_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Bk.jpg",
+    "Size": 83538,
+    "Cache": "9a851ba6993bcc06d8da.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/origami-cloud-fleet_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Dn.jpg",
+    "Size": 17707,
+    "Cache": "bd75145943209b785f8f.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/origami-cloud-fleet_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Ft.jpg",
+    "Size": 84960,
+    "Cache": "ae4f33106ba185b0dbd8.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/origami-cloud-fleet_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Lf.jpg",
+    "Size": 80556,
+    "Cache": "771db3f96b7efe3de360.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/origami-cloud-fleet_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Rt.jpg",
+    "Size": 82916,
+    "Cache": "15ce822c19a134b9935a.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/origami-cloud-fleet_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/origami-cloud-fleet_Up.jpg",
+    "Size": 108790,
+    "Cache": "3b02e8d8fd4bbb6c3da7.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/petaltide-shrine_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Bk.jpg",
+    "Size": 76842,
+    "Cache": "3d98f0fa8257a6d65b26.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/petaltide-shrine_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Dn.jpg",
+    "Size": 56641,
+    "Cache": "51c7edd62d8b172dd1ad.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/petaltide-shrine_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Ft.jpg",
+    "Size": 74774,
+    "Cache": "77deced402bf53047dff.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/petaltide-shrine_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Lf.jpg",
+    "Size": 65143,
+    "Cache": "0088d0d80f445f21b8ba.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/petaltide-shrine_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Rt.jpg",
+    "Size": 75573,
+    "Cache": "d1b360eefe190a567da7.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/petaltide-shrine_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/petaltide-shrine_Up.jpg",
+    "Size": 72071,
+    "Cache": "4b714f8bb375045b2a76.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sahara-sunrise_Bk": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Bk.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Bk.png",
+    "Size": 3430274,
+    "Cache": "57748a3cc6cb0844b5be.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sahara-sunrise_Dn": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Dn.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Dn.png",
+    "Size": 4665588,
+    "Cache": "eed9bcfcfebac60298f5.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sahara-sunrise_Ft": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Ft.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Ft.png",
+    "Size": 3561465,
+    "Cache": "192cb8ee76ed0f16374f.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sahara-sunrise_Lf": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Lf.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Lf.png",
+    "Size": 3478042,
+    "Cache": "7a86d763b2fb624f2c8f.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sahara-sunrise_Rt": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Rt.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Rt.png",
+    "Size": 3585950,
+    "Cache": "a7be92bd21e57f57db44.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sahara-sunrise_Up": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Up.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sahara-sunrise_Up.png",
+    "Size": 2375680,
+    "Cache": "c0730cb7c2ced1208f90.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sakura-evening_Bk": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sakura-evening_Bk.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sakura-evening_Bk.png",
+    "Size": 2594398,
+    "Cache": "b16ecc237a37fb07fce3.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sakura-evening_Dn": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sakura-evening_Dn.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sakura-evening_Dn.png",
+    "Size": 2230660,
+    "Cache": "08cd18482a4903505148.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sakura-evening_Ft": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sakura-evening_Ft.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sakura-evening_Ft.png",
+    "Size": 2672265,
+    "Cache": "2738b200d6305fa68bff.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sakura-evening_Lf": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sakura-evening_Lf.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sakura-evening_Lf.png",
+    "Size": 2537827,
+    "Cache": "2681d2c14a9e0e490ef0.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sakura-evening_Rt": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sakura-evening_Rt.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sakura-evening_Rt.png",
+    "Size": 2539538,
+    "Cache": "0cb1ec0e9aba999090f9.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/sakura-evening_Up": {
+    "Path": "assets/elisium-v3/skyboxes-v2/sakura-evening_Up.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/sakura-evening_Up.png",
+    "Size": 2333646,
+    "Cache": "e379ecbcd055fa24f387.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solar-city-2026_Bk": {
+    "Path": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Bk.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Bk.png",
+    "Size": 2422244,
+    "Cache": "02604e0e82a7e1350f6e.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solar-city-2026_Dn": {
+    "Path": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Dn.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Dn.png",
+    "Size": 2071090,
+    "Cache": "ffe5f29beed352eae008.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solar-city-2026_Ft": {
+    "Path": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Ft.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Ft.png",
+    "Size": 2494516,
+    "Cache": "752bb48e351b0c59bbbb.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solar-city-2026_Lf": {
+    "Path": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Lf.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Lf.png",
+    "Size": 2398827,
+    "Cache": "a0d11ca172360a8137b6.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solar-city-2026_Rt": {
+    "Path": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Rt.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Rt.png",
+    "Size": 2512626,
+    "Cache": "284097f0fbc5ef62f5b3.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solar-city-2026_Up": {
+    "Path": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Up.png",
+    "Legacy": "assets/elisium-v3/skyboxes-v2/solar-city-2026_Up.png",
+    "Size": 2536985,
+    "Cache": "faab166507b7d8ee785b.png",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solstice-heliostats_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Bk.jpg",
+    "Size": 69879,
+    "Cache": "c0f08ddbf78bd47bc923.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solstice-heliostats_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Dn.jpg",
+    "Size": 18926,
+    "Cache": "b35c85544910145301b8.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solstice-heliostats_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Ft.jpg",
+    "Size": 72258,
+    "Cache": "fbc9d8b39f48192a0798.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solstice-heliostats_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Lf.jpg",
+    "Size": 73373,
+    "Cache": "f10cff5ec7198b6a5a98.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solstice-heliostats_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Rt.jpg",
+    "Size": 74879,
+    "Cache": "44ebf30498ee289a8e4a.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/solstice-heliostats_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/solstice-heliostats_Up.jpg",
+    "Size": 59903,
+    "Cache": "63a5396559d9dc535f9f.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/stratosphere-regatta_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Bk.jpg",
+    "Size": 83939,
+    "Cache": "27583ea6c3309608cc8d.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/stratosphere-regatta_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Dn.jpg",
+    "Size": 36799,
+    "Cache": "9380952405d5fdb42302.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/stratosphere-regatta_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Ft.jpg",
+    "Size": 90100,
+    "Cache": "686cde9cf3d22f2a4e86.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/stratosphere-regatta_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Lf.jpg",
+    "Size": 89948,
+    "Cache": "c50c7c36d852158d57b9.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/stratosphere-regatta_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Rt.jpg",
+    "Size": 87868,
+    "Cache": "1b219314b573684e09c3.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/stratosphere-regatta_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/stratosphere-regatta_Up.jpg",
+    "Size": 50300,
+    "Cache": "2e117d0455a1bd45537c.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/summer-final-2026_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Bk.jpg",
+    "Size": 150431,
+    "Cache": "e2622a9230734abd5d74.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/summer-final-2026_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Dn.jpg",
+    "Size": 23464,
+    "Cache": "cfad4742b1766accb743.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/summer-final-2026_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Ft.jpg",
+    "Size": 152926,
+    "Cache": "a101ba16fcb846d2a5de.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/summer-final-2026_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Lf.jpg",
+    "Size": 153052,
+    "Cache": "eb6a2d5ae6318811b95a.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/summer-final-2026_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Rt.jpg",
+    "Size": 151760,
+    "Cache": "943880302bb804dd2dab.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/summer-final-2026_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/summer-final-2026_Up.jpg",
+    "Size": 31103,
+    "Cache": "3c8fe415539ec446b306.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/thunderhead-array_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Bk.jpg",
+    "Size": 64573,
+    "Cache": "c33e22524b4d1182ada4.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/thunderhead-array_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Dn.jpg",
+    "Size": 23435,
+    "Cache": "ddfe95918c527038ba3d.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/thunderhead-array_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Ft.jpg",
+    "Size": 85726,
+    "Cache": "37f73a67e0c3348c06dc.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/thunderhead-array_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Lf.jpg",
+    "Size": 70896,
+    "Cache": "a5a8ae1781db2c0e559e.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/thunderhead-array_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Rt.jpg",
+    "Size": 71749,
+    "Cache": "c167c985bef0a635bd18.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/thunderhead-array_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/thunderhead-array_Up.jpg",
+    "Size": 91927,
+    "Cache": "f74e9eca6b4d554ca392.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/totality-over-the-fjord_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Bk.jpg",
+    "Size": 48078,
+    "Cache": "62fbd4c214d4248ce9ca.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/totality-over-the-fjord_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Dn.jpg",
+    "Size": 26291,
+    "Cache": "328f4aac920ec0d74024.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/totality-over-the-fjord_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Ft.jpg",
+    "Size": 56879,
+    "Cache": "a23cabafb3853ce6df27.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/totality-over-the-fjord_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Lf.jpg",
+    "Size": 47984,
+    "Cache": "0d0e12cfd2c45a83dbec.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/totality-over-the-fjord_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Rt.jpg",
+    "Size": 48339,
+    "Cache": "6e6a64d40c336cd01178.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/totality-over-the-fjord_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/totality-over-the-fjord_Up.jpg",
+    "Size": 35610,
+    "Cache": "4935643c05944c2280c1.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vermilion-paper-sea_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Bk.jpg",
+    "Size": 44463,
+    "Cache": "75d5a88755478028e09a.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vermilion-paper-sea_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Dn.jpg",
+    "Size": 16949,
+    "Cache": "08d3d21ab2729709abcd.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vermilion-paper-sea_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Ft.jpg",
+    "Size": 50579,
+    "Cache": "009c719f5f0c388bbd85.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vermilion-paper-sea_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Lf.jpg",
+    "Size": 48097,
+    "Cache": "a806a85ac3b3743ef470.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vermilion-paper-sea_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Rt.jpg",
+    "Size": 49450,
+    "Cache": "400768206f36ec8703b7.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vermilion-paper-sea_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vermilion-paper-sea_Up.jpg",
+    "Size": 19761,
+    "Cache": "40e4219dd79a6082b111.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vesper-glass_Bk": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Bk.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Bk.jpg",
+    "Size": 66522,
+    "Cache": "97155bc29f9f2119b2a9.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vesper-glass_Dn": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Dn.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Dn.jpg",
+    "Size": 13582,
+    "Cache": "8eee4dc9ecb88016a6cb.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vesper-glass_Ft": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Ft.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Ft.jpg",
+    "Size": 51318,
+    "Cache": "aa3a63a3d106569de299.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vesper-glass_Lf": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Lf.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Lf.jpg",
+    "Size": 82892,
+    "Cache": "8397123d1029c870adc4.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vesper-glass_Rt": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Rt.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Rt.jpg",
+    "Size": 70020,
+    "Cache": "4207a3511a21193a775a.jpg",
+    "LocalOnly": true
+  },
+  "skyboxes-v2/vesper-glass_Up": {
+    "Path": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Up.jpg",
+    "Legacy": "assets/elisium-v3/legacy-skyboxes-v2/vesper-glass_Up.jpg",
+    "Size": 42390,
+    "Cache": "3d248481f2c228e89fdb.jpg",
+    "LocalOnly": true
+  },
+  "vfx/damage-burst": {
+    "Path": "assets/elisium-v3/vfx/damage-burst.png",
+    "Legacy": "assets/elisium-v3/vfx/damage-burst.png",
+    "Size": 173919,
+    "Cache": "6d0a344e6ffe59a9239a.png",
+    "LocalOnly": true
+  },
+  "vfx/hail": {
+    "Path": "assets/elisium-v3/vfx/hail.png",
+    "Legacy": "assets/elisium-v3/vfx/hail.png",
+    "Size": 75321,
+    "Cache": "30a2fc94f54656e36029.png",
+    "LocalOnly": true
+  },
+  "vfx/muzzle-flash": {
+    "Path": "assets/elisium-v3/vfx/muzzle-flash.png",
+    "Legacy": "assets/elisium-v3/vfx/muzzle-flash.png",
+    "Size": 164215,
+    "Cache": "005d13ea09774533e780.png",
+    "LocalOnly": true
+  },
+  "vfx/rain": {
+    "Path": "assets/elisium-v3/vfx/rain.png",
+    "Legacy": "assets/elisium-v3/vfx/rain.png",
+    "Size": 107178,
+    "Cache": "8f008d716a4d22d8831b.png",
+    "LocalOnly": true
+  },
+  "vfx/slash": {
+    "Path": "assets/elisium-v3/vfx/slash.png",
+    "Legacy": "assets/elisium-v3/vfx/slash.png",
+    "Size": 146738,
+    "Cache": "f7a57048ee8fd35fdc14.png",
+    "LocalOnly": true
+  },
+  "vfx/smoke": {
+    "Path": "assets/elisium-v3/vfx/smoke.png",
+    "Legacy": "assets/elisium-v3/vfx/smoke.png",
+    "Size": 197982,
+    "Cache": "dfd8d00dc51ef2b54153.png",
+    "LocalOnly": true
+  },
+  "vfx/snowflake": {
+    "Path": "assets/elisium-v3/vfx/snowflake.png",
+    "Legacy": "assets/elisium-v3/vfx/snowflake.png",
+    "Size": 140459,
+    "Cache": "b7ab1de688f3e53ead26.png",
+    "LocalOnly": true
+  },
+  "vfx/spark": {
+    "Path": "assets/elisium-v3/vfx/spark.png",
+    "Legacy": "assets/elisium-v3/vfx/spark.png",
+    "Size": 142785,
+    "Cache": "6c74c23068b436ad3e9d.png",
+    "LocalOnly": true
+  },
+  "vfx/tracer-core": {
+    "Path": "assets/elisium-v3/vfx/tracer-core.png",
+    "Legacy": "assets/elisium-v3/vfx/tracer-core.png",
+    "Size": 86736,
+    "Cache": "8587103e212b111fc499.png",
+    "LocalOnly": true
+  }
+}
