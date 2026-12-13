@@ -1,0 +1,70 @@
+Third-party models in assets/wildlife
+
+All models below are licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Modifications: re-rigged into rigid per-bone parts, animation trimmed to a seamless loop, mesh decimated where needed,
+textures reduced to base color only and resized, re-oriented, re-exported as GLB.
+
+assets/wildlife/monarch.glb
+  "Animated Flying Fluttering Butterfly Loop" by LasquetiSpice (LasquetiSpice)
+  https://sketchfab.com/3d-models/animated-flying-fluttering-butterfly-loop-80f8d9a6dadc411e89ca366cb0cfb0d9
+  License: CC Attribution
+
+assets/wildlife/glowwing.glb
+  "Animated Butterfly" by Artistic_side (leorehman333)
+  https://sketchfab.com/3d-models/animated-butterfly-d4fbcbaab845402999f30c5aa75851e6
+  License: CC Attribution
+
+assets/wildlife/dragonfly.glb
+  "Dragonfly" by erlanggart (Erlangga1)
+  https://sketchfab.com/3d-models/dragonfly-fa3e5f2704904218a0e971e4edf63e20
+  License: CC Attribution
+
+assets/wildlife/hummingbird.glb
+  "Animated Hovering Flying Hummingbird Loop" by LasquetiSpice (LasquetiSpice)
+  https://sketchfab.com/3d-models/animated-hovering-flying-hummingbird-loop-102884713a2742ce829e368d2a790c45
+  License: CC Attribution
+
+assets/wildlife/robin.glb
+  "Eurasian Robin ( Free download )" by Nestaeric (Nestaeric)
+  https://sketchfab.com/3d-models/eurasian-robin-free-download-1fe1c2ba2c854eaca7703cce3c296b57
+  License: CC Attribution
+
+assets/wildlife/crow.glb
+  "Crow" by Alexei Ostapenko (alexanders823)
+  https://sketchfab.com/3d-models/crow-d5a9b0df4da3493688b63ce42c8a83e2
+  License: CC Attribution
+
+assets/wildlife/seagull.glb
+  "Seagull" by Dayvable (Dayvable)
+  https://sketchfab.com/3d-models/seagull-dc42ffc81c86480e9e7f7752fa134174
+  License: CC Attribution
+
+assets/wildlife/bat.glb
+  "Bat" by matisosanimation (matisosanimation)
+  https://sketchfab.com/3d-models/bat-28af38de4d2c401d809148c7f63a73f9
+  License: CC Attribution
+
+assets/wildlife/eagle.glb
+  "animated EAGLE" by Asim3d (Asim3d)
+  https://sketchfab.com/3d-models/animated-eagle-8fb150270adb45aa9653e857f3fa351b
+  License: CC Attribution
+
+assets/wildlife/elder_dragon.glb
+  "Animated Dragon Three Motion Loops" by LasquetiSpice (LasquetiSpice)
+  https://sketchfab.com/3d-models/animated-dragon-three-motion-loops-eca98cf6cd084c1596cecf716e110c29
+  License: CC Attribution
+
+assets/wildlife/demon_dragon.glb
+  "Demon Dragon Full Texture" by endlessvoidmc (endlessvoidmc)
+  https://sketchfab.com/3d-models/demon-dragon-full-texture-19035a72cdcb4abfa2c161de32823e6b
+  License: CC Attribution
+
+assets/wildlife/teal_dragon.glb
+  "Dragon Flying Cycle" by RedCoreTimber (RedCoreTimber)
+  https://sketchfab.com/3d-models/dragon-flying-cycle-ae0831702eac462a9969ff4f8bd57710
+  License: CC Attribution
+
+assets/wildlife/flint_maw.glb
+  "Flint Maw" by Spinnee (Spinnee)
+  https://sketchfab.com/3d-models/flint-maw-f301bd397cd6492b9df719313ecc51fe
+  License: CC Attribution
