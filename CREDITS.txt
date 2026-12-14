@@ -68,3 +68,44 @@ assets/wildlife/flint_maw.glb
   "Flint Maw" by Spinnee (Spinnee)
   https://sketchfab.com/3d-models/flint-maw-f301bd397cd6492b9df719313ecc51fe
   License: CC Attribution
+
+
+Third-party models in assets/worldfx
+
+Modifications: single meshes extracted, decimated, recentered and rescaled, textures reduced to base color only and resized,
+animation removed, re-exported as GLB.
+
+assets/worldfx/meteor.glb
+  "Meteor" by mvrc.art (mvrc.art)
+  https://sketchfab.com/3d-models/meteor-d3a5a7e9a7d24b76841bf0f49d56a5f3
+  License: CC Attribution (https://creativecommons.org/licenses/by/4.0/)
+
+assets/worldfx/asteroid_a.glb, assets/worldfx/asteroid_b.glb, assets/worldfx/asteroid_c.glb
+  "Asteroids Pack (rocky version)" by SebastianSosnowski (SebastianSosnowski)
+  https://sketchfab.com/3d-models/asteroids-pack-rocky-version-adde1ecf129e4509be8af61b84bafa85
+  License: CC Attribution (https://creativecommons.org/licenses/by/4.0/)
+
+assets/worldfx/fire_tornado.glb
+  "Fire tornado" by OPREXT (OPREXT)
+  https://sketchfab.com/3d-models/fire-tornado-b22f1181514946c18fc07980c2d2b63a
+  License: CC Attribution (https://creativecommons.org/licenses/by/4.0/)
+
+
+Third-party sounds in assets/worldfx
+
+Modifications: trimmed, faded, downmixed to mono, resampled to 44.1 kHz, loudness matched, re-encoded as Ogg Vorbis.
+
+assets/worldfx/thunder_crack.ogg
+  "Nosferatu thunderclap - Richard Humphries.wav" by Richard Humphries
+  https://commons.wikimedia.org/wiki/File:Nosferatu_thunderclap_-_Richard_Humphries.wav
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+assets/worldfx/thunder_roll_a.ogg, assets/worldfx/thunder_roll_b.ogg, assets/worldfx/thunder_roll_c.ogg
+  "Rhumphries - rbh-thunder-storm.ogg" by RHumphries
+  https://commons.wikimedia.org/wiki/File:Rhumphries_-_rbh-thunder-storm.ogg
+  License: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+
+assets/worldfx/rain_loop.ogg
+  "Rain.ogg" by ジダネ (Wikimedia Commons)
+  https://commons.wikimedia.org/wiki/File:Rain.ogg
+  License: Public domain, looped with a crossfade
