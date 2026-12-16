@@ -109,3 +109,27 @@ assets/worldfx/rain_loop.ogg
   "Rain.ogg" by ジダネ (Wikimedia Commons)
   https://commons.wikimedia.org/wiki/File:Rain.ogg
   License: Public domain, looped with a crossfade
+
+Fonts in assets/fonts
+
+Files are unmodified copies of the fonts as published on dafont.com.
+
+assets/fonts/Bulletin.ttf
+  "Bulletin" by Leon Burgshire
+  https://www.dafont.com/bulletin.font
+  License: SIL Open Font License 1.1 (as listed by the author on dafont.com)
+
+assets/fonts/Pixuf.ttf
+  "Pixuf" by erytau
+  https://www.dafont.com/pixuf.font
+  License: CC0 1.0 (public domain dedication, per the author's note)
+
+assets/fonts/VidaeHind.ttf
+  "Vidae Hind" by Tim Oth, original letterforms by Zoey Vinae
+  https://www.dafont.com/vidae-hind.font
+  License: SIL Open Font License 1.1, full text in assets/fonts/VidaeHind-OFL.txt
+
+assets/fonts/MonoTerminalCAMS.ttf
+  "Mono Terminal CAMS IIA" by JustAnotherMatt
+  https://www.dafont.com/mono-terminal-cams-iia.font
+  License: SIL Open Font License 1.1 (as listed by the author on dafont.com)
