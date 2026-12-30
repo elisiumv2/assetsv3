@@ -133,3 +133,10 @@ assets/fonts/MonoTerminalCAMS.ttf
   "Mono Terminal CAMS IIA" by JustAnotherMatt
   https://www.dafont.com/mono-terminal-cams-iia.font
   License: SIL Open Font License 1.1 (as listed by the author on dafont.com)
+
+Icons in icons
+
+icons/*-fill.png and icons/*-bold.png
+  Phosphor Icons, copyright (c) 2023 Phosphor Icons
+  https://phosphoricons.com
+  License: MIT
