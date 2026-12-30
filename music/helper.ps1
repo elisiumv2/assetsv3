@@ -3,7 +3,7 @@ param([string]$Key, [int]$Port = 47823, [switch]$Muted)
 if ($Key -cnotmatch '^[0-9a-f]{32}\z') { Write-Host '  That key is not right. Copy the command from the music page again.' -ForegroundColor Red; Start-Sleep 5; return }
 
 $ErrorActionPreference = 'Stop'
-$Version = 2
+$Version = 3
 $Base = "http://127.0.0.1:$Port/"
 $Page = @'
 <!doctype html>
@@ -49,14 +49,15 @@ $Tube = @'
 		if (box && box.width) { result.skip = true; result.x = box.x + box.width / 2; result.y = box.y + box.height / 2; }
 		return result;
 	}
-	const data = player.getVideoData ? player.getVideoData() : null, state = player.getPlayerState();
-	if (data && data.video_id && data.video_id !== wanted) {
-		if (window.elisiumSong !== wanted) return answer("loading");
+	const data = player.getVideoData ? player.getVideoData() : null, state = player.getPlayerState(), now = data && data.video_id;
+	if (now && state === 1 && !window.elisiumSong && location.host === "music.youtube.com") window.elisiumSong = now;
+	if (now && now !== (window.elisiumSong || wanted)) {
+		if (!window.elisiumSong) return answer("loading");
 		player.pauseVideo(); return answer("ended");
 	}
 	if (state === 0) return answer("ended");
 	if (state === 5) player.playVideo();
-	if (state === 1) window.elisiumSong = wanted;
+	if (state === 1) window.elisiumSong = now || wanted;
 	const result = answer({ 1: "playing", 2: "paused" }[state] || "loading");
 	result.signed = !!(window.ytcfg && ytcfg.get && ytcfg.get("LOGGED_IN"));
 	result.position = player.getCurrentTime() || 0; result.duration = player.getDuration() || 0;
@@ -85,6 +86,7 @@ $State = @{
 	Volume = 50; Leveled = $false; Art = $null; Sessions = $null; Linked = $false; Socket = $null; Next = $null; Left = $false; Beat = [datetime]::MinValue; Message = 0
 	GameSeen = Get-Date; MediaRead = [datetime]::MinValue; MediaApp = ''; Signing = ''
 }
+$Tubes = @{ youtube = 'www.youtube.com'; ytmusic = 'music.youtube.com' }
 $Folder = "$env:LOCALAPPDATA\ElisiumMusic"
 $Chrome = @("$env:ProgramFiles\Google\Chrome\Application\chrome.exe", "${env:ProgramFiles(x86)}\Google\Chrome\Application\chrome.exe", "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
 $Browser = @("${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe", "$env:ProgramFiles\Microsoft\Edge\Application\msedge.exe", $Chrome) | Where-Object { $_ -and (Test-Path $_) } | Select-Object -First 1
@@ -297,7 +299,7 @@ function Update-Player {
 	if (-not $State.Player.kind -or $State.Player.kind -eq 'web' -or $State.Player.state -in 'ended', 'error') { return }
 	$Now = $null
 	try {
-		if ($State.Player.kind -eq 'youtube') { $Now = Invoke-Script $Tube.Replace('SONG', $State.Player.id) } else { $Now = Invoke-Script 'typeof now === "object" ? now : null' }
+		if ($Tubes[$State.Player.kind]) { $Now = Invoke-Script $Tube.Replace('SONG', $State.Player.id) } else { $Now = Invoke-Script 'typeof now === "object" ? now : null' }
 	} catch { $State.Player.state = 'error'; $State.Player.error = [string]$_.Exception.Message; return }
 	if (-not $Now -or $Now.id -cne $State.Player.id) { return }
 	if ($Now.state -eq 'playing' -and -not $State.Leveled) { $State.Leveled = $true; Set-Level }
@@ -307,7 +309,7 @@ function Update-Player {
 }
 
 function Set-Level {
-	if ($State.Player.kind -eq 'youtube') { $null = Invoke-Script "(() => { const p = document.getElementById('movie_player'); if (p && p.setVolume) { p.unMute(); p.setVolume($($State.Volume)); } })()" }
+	if ($Tubes[$State.Player.kind]) { $null = Invoke-Script "(() => { const p = document.getElementById('movie_player'); if (p && p.setVolume) { p.unMute(); p.setVolume($($State.Volume)); } })()" }
 	elseif ($State.Player.kind) { $null = Invoke-Script "typeof control === 'function' && control('volume', $($State.Volume))" }
 }
 
@@ -326,7 +328,7 @@ function Get-State {
 
 function Start-Song($Kind, $Id) {
 	Open-Player
-	if ($Kind -eq 'youtube') { Open-Address "https://www.youtube.com/watch?v=$Id" }
+	if ($Tubes[$Kind]) { Open-Address "https://$($Tubes[$Kind])/watch?v=$Id" }
 	else {
 		if (-not (Invoke-Script '!window.elisiumGone && typeof load === "function"')) {
 			Open-Address "${Base}player?k=$Key"
@@ -338,7 +340,7 @@ function Start-Song($Kind, $Id) {
 
 function Invoke-Play($Order) {
 	$Kind = [string]$Order.kind; $Id = [string]$Order.id
-	$Fine = switch ($Kind) { 'youtube' { $Id -cmatch '^[\w\-]{11}\z' } 'soundcloud' { $Id -match '^https://soundcloud\.com/[\w\-]+/(sets/)?[\w\-]+\z' } default { $false } }
+	$Fine = switch ($Kind) { { $Tubes[$_] } { $Id -cmatch '^[\w\-]{11}\z' } 'soundcloud' { $Id -match '^https://soundcloud\.com/[\w\-]+/(sets/)?[\w\-]+\z' } default { $false } }
 	if (-not $Fine) { throw 'That song link is not valid.' }
 	$State.Leveled = $false
 	$State.Player = @{ kind = $Kind; id = $Id; state = 'loading'; position = 0; duration = 0; error = '' }
@@ -360,7 +362,7 @@ function Invoke-Control($Order) {
 		if ($Action -eq 'volume') { Set-Level; return }
 		if ($Action -eq 'stop') { Open-Address "${Base}player?k=$Key"; $State.Player = @{ kind = ''; id = ''; state = 'idle'; position = 0; duration = 0; error = '' }; return }
 		if ($Action -eq 'skip') {
-			if ($State.Player.kind -ne 'youtube') { return }
+			if (-not $Tubes[$State.Player.kind]) { return }
 			$Now = Invoke-Script $Tube.Replace('SONG', $State.Player.id)
 			if (-not $Now.skip) { throw 'This ad can not be skipped yet.' }
 			foreach ($Type in 'mousePressed', 'mouseReleased') { $null = Send-Browser 'Input.dispatchMouseEvent' @{ type = $Type; x = $Now.x; y = $Now.y; button = 'left'; clickCount = 1 } }
@@ -369,7 +371,7 @@ function Invoke-Control($Order) {
 		$Seconds = $Value.ToString([Globalization.CultureInfo]::InvariantCulture)
 		$Call = @{ pause = 'pauseVideo()'; resume = 'playVideo()'; seek = "seekTo($Seconds, true)" }[$Action]
 		if (-not $Call) { return }
-		if ($State.Player.kind -eq 'youtube') { $null = Invoke-Script "(() => { const p = document.getElementById('movie_player'); if (p && p.pauseVideo) p.$Call; })()" }
+		if ($Tubes[$State.Player.kind]) { $null = Invoke-Script "(() => { const p = document.getElementById('movie_player'); if (p && p.pauseVideo) p.$Call; })()" }
 		else { $null = Invoke-Script "typeof control === 'function' && control('$Action', $Seconds)" }
 		return
 	}
